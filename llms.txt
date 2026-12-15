@@ -1,0 +1,11 @@
+# VPN для ПК — гид 2026
+
+> На ПК VPN удобнее всего подключать через клиент, который поддерживает VLESS: Happ, v2RayTun или Hiddify. Ставьте программы только с официальных сайтов и выбирайте сервис, который работает у вашего провайдера. Mamba VPN подключается к Windows и macOS через Happ, на одной подписке — до 10 устройств.
+
+Обновлено: 11 декабря 2026.
+
+## Страницы
+- [Бесплатный VPN для ПК: что выбрать в 2026](https://vpn-dlya-pk.com/besplatnyy/)
+- [VPN на Windows 10 и 11: как настроить](https://vpn-dlya-pk.com/windows/)
+- [VPN на Mac (macOS): как настроить](https://vpn-dlya-pk.com/macos/)
+- [VPN для Telegram на ПК: если не грузятся фото и видео](https://vpn-dlya-pk.com/dlya-telegram-na-pk/)
